@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="MavenDemo" />
+        <module name="MybatisDemo" />
+        <module name="pro260715" />
+        <module name="pro260728" />
+        <module name="pro260718" />
+        <module name="pro260711" />
+        <module name="LibraryDemo" />
+        <module name="A0709TestDemo" />
+        <module name="pro260713" />
+        <module name="pro260714" />
+        <module name="JDBC-DEMO" />
+        <module name="MyBatisTest" />
+        <module name="pro260710" />
+        <module name="pro260714Test" />
+      </profile>
+    </annotationProcessing>
     <bytecodeTargetLevel target="17" />
   </component>
 </project>

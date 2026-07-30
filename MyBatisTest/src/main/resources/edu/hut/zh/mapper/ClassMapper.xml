@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="edu.hut.zh.mapper.ClassesMapper">
+    <resultMap id="classMap" type="Classes">
+
+        <collection property="students" column="id"
+                    select="edu.hut.zh.mapper.StudentMapper.selectByClassId"/>
+    </resultMap>
+    <!--新增班级-->
+    <insert id="addClasses" parameterType="Classes">
+        INSERT INTO class(id, name, master)
+        VALUES (#{id}, #{name}, #{master})
+    </insert>
+    <!--    删除班级-->
+    <delete id="deleteClasses" parameterType="int">
+        DELETE
+        FROM class
+        WHERE id = #{id}
+    </delete>
+    <!--    更新班级信息-->
+    <update id="updateClasses" parameterType="Classes">
+        UPDATE class
+        SET name=#{name},
+            master=#{master}
+        WHERE id = #{id}
+    </update>
+    <!--    查询班级信息(通过id查询)-->
+    <select id="getClassById" parameterType="int" resultType="Classes">
+        SELECT id, name, master
+        FROM class
+        WHERE id = #{id}
+    </select>
+
+
+</mapper>

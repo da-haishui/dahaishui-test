@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="edu.hut.zh.mapper.BorrowRecordMapper">
+
+    <insert id="insert">
+        INSERT INTO borrow_records (id, record_no, reader_id, book_id, borrow_date, due_date, return_date, status, fine,
+                                    remark, create_time, update_time)
+        VALUES (#{id}, #{recordNo}, #{readerId}, #{bookId}, #{borrowDate}, #{dueDate}, #{returnDate}, #{status},
+                #{fine}, #{remark}, #{createTime}, #{updateTime})
+    </insert>
+    <update id="updateReturn">
+        UPDATE borrow_records
+        SET return_date=#{returnDate},
+            status=#{status},
+            fine=#{fine}
+        WHERE id = #{id}
+    </update>
+    <select id="selectById" resultType="edu.hut.zh.entity.BorrowRecord">
+        SELECT *
+        FROM borrow_records
+        WHERE id = #{id}
+    </select>
+    <select id="selectByReaderId" resultType="edu.hut.zh.entity.BorrowRecord">
+        SELECT *
+        FROM borrow_records
+        WHERE reader_id = #{readerId}
+    </select>
+    <select id="selectOverdue" resultType="edu.hut.zh.dto.OverdueBookDTO">
+        SELECT br.record_no,
+               rd.name      AS reader_name,
+               rd.reader_no,
+               rd.phone,
+               bk.book_name,
+               br.borrow_date,
+               br.due_date,
+               DATEDIFF(CURRENT_DATE, br.due_date) AS overdue_days
+        FROM borrow_records br
+                 JOIN readers rd ON br.reader_id=rd.id
+             JOIN books bk ON br.book_id=bk.id
+        WHERE br.due_date &lt; CURRENT_DATE AND br.status IN (1, 3)
+    </select>
+    <!-- 一对一:每条借阅记录 + 它的读者对象 + 图书对象 -->
+    <resultMap id="detailMap" type="edu.hut.zh.entity.BorrowRecord">
+        <id property="id" column="id"/>
+        <result property="recordNo" column="record_no"/>
+        <result property="readerId" column="reader_id"/>
+        <result property="bookId" column="book_id"/>
+        <result property="borrowDate" column="borrow_date"/>
+        <result property="dueDate" column="due_date"/>
+        <result property="returnDate" column="return_date"/>
+        <result property="status" column="status"/>
+        <result property="fine" column="fine"/>
+        <result property="remark" column="remark"/>
+        <!-- association:把读者信息映射成 reader 对象 -->
+        <association property="reader" javaType="edu.hut.zh.entity.Reader">
+            <id property="id" column="reader_id"/>
+            <result property="readerNo" column="reader_no"/>
+            <result property="name" column="reader_name"/>
+            <result property="phone" column="phone"/>
+        </association>
+        <!-- association:把图书信息映射成 book 对象 -->
+        <association property="book" javaType="edu.hut.zh.entity.Book">
+            <id property="id" column="book_id"/>
+            <result property="bookName" column="book_name"/>
+            <result property="author" column="author"/>
+            <result property="isbn" column="isbn"/>
+        </association>
+    </resultMap>
+
+    <select id="selectDetailList" resultMap="detailMap">
+        SELECT br.id,
+               br.record_no,
+               br.reader_id,
+               br.book_id,
+               br.borrow_date,
+               br.due_date,
+               br.return_date,
+               br.status,
+               br.fine,
+               br.remark,
+               rd.reader_no,
+               rd.name      AS reader_name,
+               rd.phone,
+               bk.book_name,
+               bk.author,
+               bk.isbn
+        FROM borrow_records br
+                 JOIN readers rd ON br.reader_id = rd.id
+                 JOIN books bk ON br.book_id = bk.id
+        ORDER BY br.borrow_date DESC
+    </select>
+
+    <!-- 统计某读者当前"借出未还"的数量(状态=1),用于校验借阅上限 -->
+    <select id="countBorrowingByReader" resultType="java.lang.Integer">
+        SELECT COUNT(*)
+        FROM borrow_records
+        WHERE reader_id = #{readerId}
+          AND status = 1
+    </select>
+</mapper>

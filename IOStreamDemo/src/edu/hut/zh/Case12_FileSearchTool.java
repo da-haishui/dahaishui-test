@@ -19,18 +19,18 @@ public class Case12_FileSearchTool {
 
         try {
             // 方式1：使用 Files.walk() 遍历
-            try (Stream<Path> paths = Files.walk(Paths.get(rootDir))) {
-                paths
-                        .filter(Files::isRegularFile)
-                        .filter(path -> path.toString().endsWith(".txt"))
-                        .forEach(path -> searchInFile(path));
-            }
+//            try (Stream<Path> paths = Files.walk(Paths.get(rootDir))) {
+//                paths
+//                        .filter(Files::isRegularFile)
+//                        .filter(path -> path.toString().endsWith(".txt"))
+//                        .forEach(path -> searchInFile(path));
+//            }
 
             // 方式2：使用 Files.walkFileTree (更底层控制)
             Files.walkFileTree(Paths.get(rootDir), new SimpleFileVisitor<Path>() {
                 @Override
                 public FileVisitResult visitFile(Path file, BasicFileAttributes attrs) {
-                    if (file.toString().endsWith(".java")) {
+                    if (file.toString().endsWith(".java") || file.toString().endsWith(".txt")) {
                         searchInFile(file);
                     }
                     return FileVisitResult.CONTINUE;

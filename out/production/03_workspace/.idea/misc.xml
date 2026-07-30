@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" project-jdk-name="17" project-jdk-type="JavaSDK">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/MavenDemo/pom.xml" />
+        <option value="$PROJECT_DIR$/MybatisDemo/pom.xml" />
+        <option value="$PROJECT_DIR$/A0709TestDemo/pom.xml" />
+        <option value="$PROJECT_DIR$/LibraryDemo/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260710/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260711/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260713/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260714/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260714Test/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260715/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260718/pom.xml" />
+        <option value="$PROJECT_DIR$/JDBC-DEMO/pom.xml" />
+        <option value="$PROJECT_DIR$/pro260728/pom.xml" />
+        <option value="$PROJECT_DIR$/MyBatisTest/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="17" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>

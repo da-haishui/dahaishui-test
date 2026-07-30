@@ -12,7 +12,17 @@ public class ArrayTask6 {
                     count++;
                 }
             }
-            System.out.println("数字" + array[i] + "出现了" + count + "次");
+
+            boolean flag = false;
+            for (int k = 0; k < i; k++) {
+                if (array[k] == array[i]) {
+                    flag = true;
+                }
+            }
+            if (!flag) {
+                System.out.println("数字" + array[i] + "出现了" + count + "次");
+            }
+
         }
     }
 }

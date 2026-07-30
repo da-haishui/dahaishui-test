@@ -37,7 +37,7 @@ public class ConstructorCreateDemo {
     public static Object generateDefaultValue(Class<?> parameterTypes) {
 
         if (parameterTypes == String.class) return "default";
-        if (parameterTypes == int.class || parameterTypes == Integer.class) return 0;
+        if (parameterTypes == int.class || parameterTypes == Integer.class) return 10;
         if (parameterTypes == boolean.class || parameterTypes == Boolean.class) return false;
 //        if (parameterTypes.isEnum()) return parameterTypes.getEnumConstants()[0];
         return null;

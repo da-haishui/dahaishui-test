@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="edu.hut.zh.mapper.StudentMapper">
+
+    <sql id="selectSql">
+        SELECT id,
+               name,
+               age,
+               gender,
+               birthday,
+               email,
+               class_id,
+               score
+        FROM student
+    </sql>
+    <insert id="addStudentByMap" parameterType="Student">
+        INSERT INTO student(name, gender, email, class_id)
+        VALUES (#{name}, #{gender}, #{email}, #{classId})
+    </insert>
+    <insert id="addStudentByList">
+        INSERT INTO student(name,gender,email,class_id)
+        VALUES
+        <foreach collection="list" item="map" separator=",">
+            (#{map.name},#{map.gender},#{map.email},#{map.classId})
+        </foreach>
+
+    </insert>
+    <update id="updateStudent">
+        UPDATE student
+        <set>
+            <if test="name!=null or name != ''">
+
+                name=#{name},
+            </if>
+            <if test="age!=0">
+                age = #{age},
+            </if>
+        </set>
+        WHERE id=#{id}
+    </update>
+
+    <select id="getStudentById" parameterType="int" resultType="Student">
+        <include refid="selectSql"></include>
+        WHERE id = #{id}
+    </select>
+    <select id="selectByClassId" parameterType="int" resultType="Student">
+        select s.id, s.name
+        from student s
+                 join class c ON s.class_id = c.id
+        WHERE c.id = #{id}
+    </select>
+    <select id="selectStudentAll">
+        SELECT *
+        FROM student s
+                 JOIN class c ON s.class_id = c.id
+    </select>
+
+    <select id="selectStudentByCondition">
+        SELECT *
+        FROM student
+        <trim prefix="WHERE" prefixOverrides="AND|OR">
+            <if test="name!=null and name !='' ">
+                AND name like concat('%',#{name},'%')
+            </if>
+            <if test="age!=0">
+                AND age>#{age}
+            </if>
+        </trim>
+        <!--        <where>-->
+
+
+        <!--            <choose>-->
+        <!--                <when test="name!=null and name !='' and age!=0">-->
+        <!--                    AND name like concat('%',#{name},'%') AND age>#{age}-->
+        <!--                </when>-->
+        <!--                <when test="name!=null and name !='' ">-->
+        <!--                    AND name like concat('%',#{name},'%')-->
+        <!--                </when>-->
+        <!--                <when test="age!=0">-->
+        <!--                    AND age>#{age}-->
+        <!--                </when>-->
+        <!--            </choose>-->
+        <!--            <if test="name!=null and name !='' ">-->
+        <!--                AND name like concat('%',#{name},'%')-->
+        <!--            </if>-->
+        <!--            <if test="age!=0">-->
+        <!--                AND age>#{age}-->
+        <!--            </if>-->
+        <!--        </where>-->
+    </select>
+
+</mapper>

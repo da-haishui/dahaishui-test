@@ -29,7 +29,7 @@ public class Case12_FileSearchDemo {
 //                        .forEach(path -> searchInFile(path));
 //
 //            }
-
+//
 //            try (
 //                    Stream<Path> paths2 = Files.walk(rootDir)
 //            ) {
@@ -50,7 +50,20 @@ public class Case12_FileSearchDemo {
                         searchInFile(file);
                         count++;
                     }
+//                    return;
                     return FileVisitResult.CONTINUE;
+                }
+
+                @Override
+                public FileVisitResult postVisitDirectory(Path dir, IOException exc) throws IOException {
+                    System.out.println("所有目录遍历完成！");
+                    return super.postVisitDirectory(dir, exc);
+                }
+
+                @Override
+                public FileVisitResult preVisitDirectory(Path dir, BasicFileAttributes attrs) throws IOException {
+                    System.out.println("进入目录" + dir);
+                    return super.preVisitDirectory(dir, attrs);
                 }
             });
             // 输出结果
@@ -59,6 +72,12 @@ public class Case12_FileSearchDemo {
             System.out.println("找到" + count + "个java文件");
         } catch (IOException e) {
             e.printStackTrace();
+        } finally {
+            // 清理内存
+            results.clear();
+            results = null;
+            // 建议垃圾回收
+            System.gc();
         }
 
     }

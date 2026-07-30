@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="49c0ac05-7cb8-4062-8392-e0f7b25cb339" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../A0709TestDemo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../A0709TestDemo/src/main/java/edu/hut/zh/RandomDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../A260703Task/A260703Task.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../A260703Task/src/edu/hut/zh/entity/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../A260703Task/src/edu/hut/zh/entity/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AnnotationsDemo/src/edu/hut/zh/Questions/MultipleQuestion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AnnotationsDemo/src/edu/hut/zh/Questions/Question.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AnnotationsDemo/src/edu/hut/zh/Questions/SingleQuestion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AnnotationsDemo/src/edu/hut/zh/Questions/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Emp/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Emp/FullTimeEmployee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Emp/PartTimeEmployee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Emp/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Media/MediaPlayer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Media/MusicPlayer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Media/QualityAdjustable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Media/SubtitleSupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Media/VideoPlayer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Pay/Alipay.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Pay/CashPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Pay/Payment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Pay/PaymentProcessor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Pay/Refundable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Pay/WeChatPay.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/People/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/People/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Vehicles/Bicycle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Vehicles/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Vehicles/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Vehicles/Truck.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Vehicles/Vehicles.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Vehicles/chargeable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/demo/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/entity/BankAccount.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/entity/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/entity/Date.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/entity/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/entity/Phone.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/entity/Rectangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/gra/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/gra/Cylinder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/gra/Rect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/gra/Shape.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/gra/Square.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/gra/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExceptionDemo/src/edu/hut/zh/Trangle/CannotBuildingTrangleException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExceptionDemo/src/edu/hut/zh/Trangle/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExceptionDemo/src/edu/hut/zh/Trangle/Trangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/PathDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Review1_BufferWR.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Review2_CopyImage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Review3_NIOFilesAPI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Review4_FileSearchTool.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/Dao/BaseDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/classes/dao/ClassDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/classes/dao/ClassDaoImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/classes/service/ClassServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/classes/test/TestClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/demo/ClassService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/entity/Class.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/entity/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/test/ClassTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBC-DEMO/src/main/java/edu/hut/zh/test/StudentTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBCDemo/JDBCDemo.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JDBCDemo/src/edu/hut/zh/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/FunctionDemo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/lambda/ConsumerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/lambda/FunctionTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/lambda/FunctionTest2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/lambda/PredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/lambda/SupplierTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/lambda/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/test/Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/test/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LambdaDemo/src/edu/hut/zh/test/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/LibraryDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/demo/BorrowService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/demo/impl/BorrowServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/dto/BookDetailDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/dto/OverdueBookDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/dto/ReaderBorrowDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/entity/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/entity/BookCategory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/entity/BorrowRecord.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/entity/Reader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/mapper/BookCategoryMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/mapper/BookMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/mapper/BorrowRecordMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/java/edu/hut/zh/mapper/ReaderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/resources/mapper/BookCategoryMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/resources/mapper/BookMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/resources/mapper/BorrowRecordMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/resources/mapper/ReaderMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../LibraryDemo/src/main/resources/mybatis-config.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenDemo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenDemo/src/main/java/com/yjx/JDBCDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenDemo/src/main/java/com/yjx/JDBCDemo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenDemo/src/main/java/com/yjx/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/java/edu/hut/zh/demo/test1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/java/edu/hut/zh/entity/Classes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/java/edu/hut/zh/entity/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/java/edu/hut/zh/mapper/ClassesMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/java/edu/hut/zh/mapper/StudentMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/resources/datasource.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/resources/edu/hut/zh/mapper/ClassMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/resources/edu/hut/zh/mapper/StudentMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/resources/logback.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MyBatisTest/src/main/resources/mybatis-config.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MybatisDemo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MybatisDemo/src/main/java/com/yjx/MyBatisDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MybatisDemo/src/main/java/com/yjx/mapper/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MybatisDemo/src/main/java/com/yjx/pojo/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MybatisDemo/src/main/resources/com/yjx/mapper/UserMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MybatisDemo/src/main/resources/mybatis-config.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ReflectionAndAnnotationsDemo/src/edu/hut/zh/ReviewConstructorCreate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StreamDemo/src/edu/hut/zh/Task/TestUser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StreamDemo/src/edu/hut/zh/Task/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StreamDemo/src/edu/hut/zh/test/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringBufferDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringBufferDemo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringBufferDemo3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringBufferDemo4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringDemo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringDemo3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringDemo4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/Task2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/Task3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Task/src/test1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../UtilDemo/src/edu/hut/zh/countDigit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../object.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/AnnotationsDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/ReflectionDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/Review1RefDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/Review2RefDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/Review3IOStream.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/Review4IOStream.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/Task/task1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/Task/task2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/Task/task3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/entity/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/entity/Table.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/entity/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/learning1/DateDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/learning1/LocatDateDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/learning1/RegexDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/learning1/Task1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260710/src/main/java/edu/hut/zh/learning1/Task2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/learning1/LinkedListDemo01.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/learning1/LinkedListDemo02.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/learning1/LinkedListDemo03.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/learning1/ListDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/learning1/SetDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/learning1/VectorDemo01.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/task1/CartItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/task1/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/task1/ShoppingCart.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/task1/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/task2/SortedList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/task3/StudentManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260711/src/main/java/edu/hut/zh/task4/ListPerformanceComparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/Box.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/FileInputDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/FileOutputDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/FileTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/FileTest2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/ObjectInputOutputDem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/UpperBoundDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/test1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/learning1/walkFilesDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/task/FileTask1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/task/FileTask2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260713/src/main/java/edu/hut/zh/task/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Example/BatchDataProcessor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Example/InterruptFlag.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Example/WebServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Thread/CallalbeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Thread/RunnableTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Thread/ThreadDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Thread/ThreadTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Thread/Ticket.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714/src/main/java/edu/hut/zh/Thread/TicketTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714Test/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714Test/src/main/java/edu/hut/zh/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714Test/src/main/java/edu/hut/zh/demo/StudentManage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260714Test/src/main/java/edu/hut/zh/entity/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260715/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260715/src/main/java/edu/hut/zh/test/DebugTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260718/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260718/src/main/java/edu/hut/zh/annotation/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260718/src/main/java/edu/hut/zh/annotation/Range.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260718/src/main/java/edu/hut/zh/annotation/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260718/src/main/java/edu/hut/zh/entity/PropertiesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260718/src/main/java/edu/hut/zh/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pro260728/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/index.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/claudeCodeTabState.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/claudeCodeTabState.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Case10_NIOFilesAPI.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Case8_EncodingSolution.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Case9_KeyboardToFile.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Animal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Bird.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Cat.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/Dog.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ClassDemo/src/edu/hut/zh/classTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Case10_NIOFilesAPI.java" beforeDir="false" afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Case10_NIOFilesAPI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Case12_FileSearchDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Case12_FileSearchDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Case12_FileSearchTool.java" beforeDir="false" afterPath="$PROJECT_DIR$/../IOStreamDemo/src/edu/hut/zh/Case12_FileSearchTool.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ReflectionAndAnnotationsDemo/src/edu/hut/zh/ConstructorCreateDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ReflectionAndAnnotationsDemo/src/edu/hut/zh/ConstructorCreateDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StreamDemo/src/edu/hut/zh/test/StreamDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../StreamDemo/src/edu/hut/zh/test/StreamDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/StringDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/Task1.java" beforeDir="false" afterPath="$PROJECT_DIR$/../StringDemo/src/edu/hut/zh/Task1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Task/src/ArrayTask6.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Task/src/ArrayTask6.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UtilDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../UtilDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UtilDemo/src/edu/hut/zh/StringBuilderDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../UtilDemo/src/edu/hut/zh/StringBuilderDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../bb.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/03_workspace/.idea/claudeCodeTabState.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/03_workspace/.idea/claudeCodeTabState.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/03_workspace/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/03_workspace/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/03_workspace/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/03_workspace/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/03_workspace/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/03_workspace/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/ArrayListDemo/edu/hut/zh/ArrayListDemo2.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/ArrayListDemo/edu/hut/zh/ArrayListDemo2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/ArrayListDemo/edu/hut/zh/Person.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/ArrayListDemo/edu/hut/zh/Person.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/CollectionsDemo/edu/hut/zh/CollectionsDemo1.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/CollectionsDemo/edu/hut/zh/CollectionsDemo1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/FileDemo/edu/hut/zh/FileDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/FileDemo/edu/hut/zh/FileDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case10_NIOFilesAPI.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case10_NIOFilesAPI.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchDemo$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchDemo$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchTool$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchTool$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchTool.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/IOStreamDemo/edu/hut/zh/Case12_FileSearchTool.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/LinkedListDemo/edu/hut/zh/Counter.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/LinkedListDemo/edu/hut/zh/Counter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/LinkedListDemo/edu/hut/zh/SynchronizedDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/LinkedListDemo/edu/hut/zh/SynchronizedDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/SetDemo/edu/hut/zh/HashSetDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/SetDemo/edu/hut/zh/HashSetDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/StreamDemo/edu/hut/zh/test/StreamDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/../out/production/StreamDemo/edu/hut/zh/test/StreamDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../student.ser" beforeDir="false" afterPath="$PROJECT_DIR$/../student.ser" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../test.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../test.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../test.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../test1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../test_copy.jpg" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3HBFq9M2Vgfl0bTEaeAoCRGV2PU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;test1&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="49c0ac05-7cb8-4062-8392-e0f7b25cb339" name="Changes" comment="" />
+      <created>1782440950639</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782440950639</updated>
+      <workItem from="1782440951659" duration="1104000" />
+      <workItem from="1785333745544" duration="621000" />
+      <workItem from="1785372210387" duration="781000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

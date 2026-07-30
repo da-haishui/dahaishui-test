@@ -183,5 +183,13 @@ public class StreamDemo {
                 .filter(e -> e.getYearsOfService() >= 5 && e.isFullTime())
                 .sorted(Comparator.comparing(Employee::getSalary).reversed())
                 .forEach(System.out::println);
+        List<Integer> list = new ArrayList<>();
+        list.add(1);
+
+        list.add(2);
+        list.add(3);
+        list.add(4);
+        Map<Integer, Integer> collect = list.stream().collect(Collectors.toMap(i -> i, i -> i * i));
+        collect.forEach((k, v) -> System.out.println(k + ":" + v));
     }
 }

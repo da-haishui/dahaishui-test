@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="edu.hut.zh.mapper.ReaderMapper">
+
+    <insert id="insert" parameterType="edu.hut.zh.entity.Reader"
+            useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO readers (reader_no, name, gender, phone, email, address, register_date, status, create_time)
+        VALUES (#{readerNo}, #{name}, #{gender}, #{phone}, #{email}, #{address}, #{registerDate}, #{status},
+                #{createTime})
+    </insert>
+
+    <update id="updateById">
+        UPDATE readers
+        SET reader_no=#{readerNo},
+            name=#{name},
+            gender=#{gender},
+            phone=#{phone},
+            email=#{email},
+            address=#{address},
+            register_date=#{registerDate},
+            status=#{status}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE
+        FROM readers
+        WHERE id = #{id}
+    </delete>
+
+    <select id="selectById" resultType="edu.hut.zh.entity.Reader">
+        SELECT *
+        FROM readers
+        WHERE id = #{id}
+    </select>
+
+    <select id="selectAll" resultType="edu.hut.zh.entity.Reader">
+        SELECT *
+        FROM readers
+    </select>
+
+    <select id="selectByReaderNo" resultType="edu.hut.zh.entity.Reader">
+        SELECT *
+        FROM readers
+        WHERE reader_no = #{readerNo}
+    </select>
+
+    <!-- 一对多:一个读者 + 他的多条借阅记录 -->
+    <resultMap id="readerBorrowMap" type="edu.hut.zh.dto.ReaderBorrowDTO">
+        <id property="id" column="id"/>
+        <result property="readerNo" column="reader_no"/>
+        <result property="name" column="name"/>
+        <result property="gender" column="gender"/>
+        <result property="phone" column="phone"/>
+        <result property="email" column="email"/>
+        <result property="status" column="status"/>
+        <result property="registerDate" column="register_date"/>
+        <!-- collection:把多行 borrow_records 收集成 List<BorrowRecord> -->
+        <collection property="borrowRecords" ofType="edu.hut.zh.entity.BorrowRecord">
+            <id property="id" column="br_id"/>
+            <result property="recordNo" column="record_no"/>
+            <result property="readerId" column="reader_id"/>
+            <result property="bookId" column="book_id"/>
+            <result property="borrowDate" column="borrow_date"/>
+            <result property="dueDate" column="due_date"/>
+            <result property="returnDate" column="return_date"/>
+            <result property="status" column="br_status"/>
+            <result property="fine" column="fine"/>
+            <result property="remark" column="remark"/>
+        </collection>
+    </resultMap>
+
+    <select id="selectReaderBorrow" resultMap="readerBorrowMap">
+        SELECT rd.id,
+               rd.reader_no,
+               rd.name,
+               rd.gender,
+               rd.phone,
+               rd.email,
+               rd.status,
+               rd.register_date,
+               br.id        AS br_id,
+               br.record_no,
+               br.reader_id,
+               br.book_id,
+               br.borrow_date,
+               br.due_date,
+               br.return_date,
+               br.status    AS br_status,
+               br.fine,
+               br.remark
+        FROM readers rd
+                 LEFT JOIN borrow_records br ON br.reader_id = rd.id
+        WHERE rd.id = #{readerId}
+    </select>
+</mapper>

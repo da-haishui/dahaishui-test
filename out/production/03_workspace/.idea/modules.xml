@@ -3,11 +3,26 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/03_workspace.iml" filepath="$PROJECT_DIR$/.idea/03_workspace.iml" />
+      <module fileurl="file://$PROJECT_DIR$/A260703Task/A260703Task.iml" filepath="$PROJECT_DIR$/A260703Task/A260703Task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AnnotationsDemo/AnnotationsDemo.iml" filepath="$PROJECT_DIR$/AnnotationsDemo/AnnotationsDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/ArrayDemo/ArrayDemo.iml" filepath="$PROJECT_DIR$/ArrayDemo/ArrayDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ArrayListDemo/ArrayListDemo.iml" filepath="$PROJECT_DIR$/ArrayListDemo/ArrayListDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/ClassDemo/ClassDemo.iml" filepath="$PROJECT_DIR$/ClassDemo/ClassDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CollectionsDemo/CollectionsDemo.iml" filepath="$PROJECT_DIR$/CollectionsDemo/CollectionsDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/ExceptionDemo/ExceptionDemo.iml" filepath="$PROJECT_DIR$/ExceptionDemo/ExceptionDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/FileDemo/FileDemo.iml" filepath="$PROJECT_DIR$/FileDemo/FileDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/IOStreamDemo/IOStreamDemo.iml" filepath="$PROJECT_DIR$/IOStreamDemo/IOStreamDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JDBCDemo/JDBCDemo.iml" filepath="$PROJECT_DIR$/JDBCDemo/JDBCDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LambdaDemo/LambdaDemo.iml" filepath="$PROJECT_DIR$/LambdaDemo/LambdaDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkedListDemo/LinkedListDemo.iml" filepath="$PROJECT_DIR$/LinkedListDemo/LinkedListDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MapDemo/MapDemo.iml" filepath="$PROJECT_DIR$/MapDemo/MapDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ReflectionAndAnnotationsDemo/ReflectionAndAnnotationsDemo.iml" filepath="$PROJECT_DIR$/ReflectionAndAnnotationsDemo/ReflectionAndAnnotationsDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UtilDemo/SetDemo/SetDemo.iml" filepath="$PROJECT_DIR$/UtilDemo/SetDemo/SetDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StreamDemo/StreamDemo.iml" filepath="$PROJECT_DIR$/StreamDemo/StreamDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StringDemo/StringDemo.iml" filepath="$PROJECT_DIR$/StringDemo/StringDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Task/Task.iml" filepath="$PROJECT_DIR$/Task/Task.iml" />
       <module fileurl="file://$PROJECT_DIR$/Test/Test.iml" filepath="$PROJECT_DIR$/Test/Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ThreadDemo/ThreadDemo.iml" filepath="$PROJECT_DIR$/ThreadDemo/ThreadDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/UtilDemo/UtilDemo.iml" filepath="$PROJECT_DIR$/UtilDemo/UtilDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/loopEx/loopEx.iml" filepath="$PROJECT_DIR$/loopEx/loopEx.iml" />
       <module fileurl="file://$PROJECT_DIR$/review/review.iml" filepath="$PROJECT_DIR$/review/review.iml" />
