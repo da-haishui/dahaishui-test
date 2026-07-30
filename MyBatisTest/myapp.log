@@ -1,0 +1,545 @@
+2026-07-30 09:56:42 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 09:56:42 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 09:56:42 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 09:56:42 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 09:56:42 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 09:56:42 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 09:56:42 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 09:56:42 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 342198178.
+2026-07-30 09:56:42 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@146587a2]
+2026-07-30 09:56:42 [main] DEBUG e.h.z.m.ClassesMapper.getClassById - ==>  Preparing: SELECT id, name, master FROM class WHERE id = ?
+2026-07-30 09:56:42 [main] DEBUG e.h.z.m.ClassesMapper.getClassById - ==> Parameters: 1(Integer)
+2026-07-30 09:56:42 [main] DEBUG e.h.z.m.ClassesMapper.getClassById - <==      Total: 1
+2026-07-30 10:01:00 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:01:00 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:01:00 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:00 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:00 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:00 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:39 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:01:39 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:01:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:39 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:01:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:01:39 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:01:39 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==>  Preparing: UPDATE class SET name=?, master=? WHERE id = ?
+2026-07-30 10:01:39 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==> Parameters: Python(String), 吴熠东(String), 4(Integer)
+2026-07-30 10:01:39 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - <==    Updates: 1
+2026-07-30 10:01:55 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:01:55 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:01:55 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:55 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:55 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:55 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:01:55 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:01:55 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:01:55 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:01:55 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==>  Preparing: UPDATE class SET name=?, master=? WHERE id = ?
+2026-07-30 10:01:55 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==> Parameters: Python(String), 吴老师(String), 4(Integer)
+2026-07-30 10:01:55 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - <==    Updates: 1
+2026-07-30 10:02:10 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:02:10 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:02:10 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:10 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:10 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:10 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:10 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:02:10 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:02:10 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:02:10 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==>  Preparing: UPDATE class SET name=?, master=? WHERE id = ?
+2026-07-30 10:02:10 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==> Parameters: Python(String), 吴老师(String), 4(Integer)
+2026-07-30 10:02:10 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - <==    Updates: 1
+2026-07-30 10:02:10 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:02:44 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:02:44 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:02:44 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:44 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:44 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:44 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:02:44 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:02:44 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:02:44 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:02:44 [main] DEBUG e.h.z.m.ClassesMapper.deleteClasses - ==>  Preparing: DELETE FROM class WHERE id = ?
+2026-07-30 10:02:44 [main] DEBUG e.h.z.m.ClassesMapper.deleteClasses - ==> Parameters: 4(Integer)
+2026-07-30 10:02:44 [main] DEBUG e.h.z.m.ClassesMapper.deleteClasses - <==    Updates: 1
+2026-07-30 10:03:12 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:12 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:12 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:03:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:03:12 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:12 [main] DEBUG e.h.z.m.ClassesMapper.deleteClasses - ==>  Preparing: DELETE FROM class WHERE id = ?
+2026-07-30 10:03:12 [main] DEBUG e.h.z.m.ClassesMapper.deleteClasses - ==> Parameters: 4(Integer)
+2026-07-30 10:03:12 [main] DEBUG e.h.z.m.ClassesMapper.deleteClasses - <==    Updates: 1
+2026-07-30 10:03:12 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:12 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:12 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 792782299 to pool.
+2026-07-30 10:03:21 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:21 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:21 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:21 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:21 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:21 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:21 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:03:21 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:03:21 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:21 [main] DEBUG e.h.z.m.ClassesMapper.addClasses - ==>  Preparing: INSERT INTO class(id, name, master) VALUES (?, ?, ?)
+2026-07-30 10:03:21 [main] DEBUG e.h.z.m.ClassesMapper.addClasses - ==> Parameters: 4(Integer), Python(String), 吴老师(String)
+2026-07-30 10:03:21 [main] DEBUG e.h.z.m.ClassesMapper.addClasses - <==    Updates: 1
+2026-07-30 10:03:34 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:34 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:34 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:34 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:34 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:34 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:34 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:03:34 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:03:34 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:34 [main] DEBUG e.h.z.m.ClassesMapper.addClasses - ==>  Preparing: INSERT INTO class(id, name, master) VALUES (?, ?, ?)
+2026-07-30 10:03:34 [main] DEBUG e.h.z.m.ClassesMapper.addClasses - ==> Parameters: 4(Integer), Python(String), 吴老师(String)
+2026-07-30 10:03:34 [main] DEBUG e.h.z.m.ClassesMapper.addClasses - <==    Updates: 1
+2026-07-30 10:03:34 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:49 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:49 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:03:49 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:49 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:49 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:49 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:03:49 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:03:50 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:03:50 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:50 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==>  Preparing: UPDATE class SET name=?, master=? WHERE id = ?
+2026-07-30 10:03:50 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==> Parameters: Python(String), 吴老师(String), 4(Integer)
+2026-07-30 10:03:50 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - <==    Updates: 1
+2026-07-30 10:03:50 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:50 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:50 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:03:50 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 792782299 to pool.
+2026-07-30 10:04:07 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:04:07 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:04:07 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:04:07 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:04:07 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:04:07 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:04:07 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:04:07 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 792782299.
+2026-07-30 10:04:07 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:04:07 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==>  Preparing: UPDATE class SET name=?, master=? WHERE id = ?
+2026-07-30 10:04:07 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - ==> Parameters: Python(String), 张老师(String), 4(Integer)
+2026-07-30 10:04:07 [main] DEBUG e.h.z.m.ClassesMapper.updateClasses - <==    Updates: 1
+2026-07-30 10:04:07 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:04:07 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:04:07 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2f40e5db]
+2026-07-30 10:04:07 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 792782299 to pool.
+2026-07-30 10:12:20 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:12:20 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:12:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:36 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:12:36 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:12:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:12:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:12:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1988644427.
+2026-07-30 10:12:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@76884e4b]
+2026-07-30 10:12:36 [main] DEBUG e.h.z.m.ClassesMapper.getClassById - ==>  Preparing: SELECT id, name, master FROM class WHERE id = ?
+2026-07-30 10:12:36 [main] DEBUG e.h.z.m.ClassesMapper.getClassById - ==> Parameters: 1(Integer)
+2026-07-30 10:12:36 [main] DEBUG e.h.z.m.ClassesMapper.getClassById - <==      Total: 1
+2026-07-30 10:12:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@76884e4b]
+2026-07-30 10:12:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@76884e4b]
+2026-07-30 10:12:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1988644427 to pool.
+2026-07-30 10:48:32 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:48:32 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 10:48:32 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:48:32 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:48:32 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:48:32 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 10:48:32 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 10:48:32 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 771105389.
+2026-07-30 10:48:32 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2df6226d]
+2026-07-30 10:48:32 [main] DEBUG e.h.z.m.S.addStudentByMap - ==>  Preparing: INSERT INTO student(name, gender, email, class_id) VALUES (?, ?, ?, ?)
+2026-07-30 10:48:32 [main] DEBUG e.h.z.m.S.addStudentByMap - ==> Parameters: 吴熠东(String), F(String), aaa@qq.com(String), 1(Integer)
+2026-07-30 10:48:32 [main] DEBUG e.h.z.m.S.addStudentByMap - <==    Updates: 1
+2026-07-30 10:48:32 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2df6226d]
+2026-07-30 10:48:32 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2df6226d]
+2026-07-30 10:48:32 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2df6226d]
+2026-07-30 10:48:32 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 771105389 to pool.
+2026-07-30 11:06:20 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:06:20 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:06:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:06:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:06:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:06:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:06:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:06:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1608633989.
+2026-07-30 11:06:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:06:20 [main] DEBUG e.h.z.m.S.addStudentByList - ==>  Preparing: INSERT INTO student(name,gender,email,class_id) VALUES(?,?,?,?) , VALUES(?,?,?,?)
+2026-07-30 11:06:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:06:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:06:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:06:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1608633989 to pool.
+2026-07-30 11:07:41 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:07:41 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:07:41 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:07:41 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:07:41 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:07:41 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:07:41 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:07:41 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1608633989.
+2026-07-30 11:07:41 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:07:41 [main] DEBUG e.h.z.m.S.addStudentByList - ==>  Preparing: INSERT INTO student(name,gender,email,class_id) VALUES(?,?,?,?) , VALUES(?,?,?,?)
+2026-07-30 11:07:41 [main] DEBUG e.h.z.m.S.addStudentByList - ==> Parameters: 吴熠东(String), F(String), aaa@qq.com(String), 1(Integer), 张亮(String), M(String), aaa@qq.com(String), 2(Integer)
+2026-07-30 11:07:41 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:07:41 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:07:41 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:07:41 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1608633989 to pool.
+2026-07-30 11:08:57 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:08:57 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:08:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:08:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:08:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:08:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:08:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:08:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1608633989.
+2026-07-30 11:08:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:08:57 [main] DEBUG e.h.z.m.S.addStudentByList - ==>  Preparing: INSERT INTO student(name,gender,email,class_id) VALUES (?,?,?,?) , (?,?,?,?)
+2026-07-30 11:08:57 [main] DEBUG e.h.z.m.S.addStudentByList - ==> Parameters: 吴熠东(String), F(String), aaa@qq.com(String), 1(Integer), 张亮(String), M(String), aaa@qq.com(String), 2(Integer)
+2026-07-30 11:08:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:08:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:08:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:08:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1608633989 to pool.
+2026-07-30 11:09:20 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:09:20 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:09:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:09:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1608633989.
+2026-07-30 11:09:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:20 [main] DEBUG e.h.z.m.S.addStudentByList - ==>  Preparing: INSERT INTO student(name,gender,email,class_id) VALUES (?,?,?,?) , (?,?,?,?)
+2026-07-30 11:09:20 [main] DEBUG e.h.z.m.S.addStudentByList - ==> Parameters: 吴熠东(String), F(String), aaa@qq.com(String), 1(Integer), 张亮(String), M(String), bbb@qq.com(String), 2(Integer)
+2026-07-30 11:09:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:20 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:20 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1608633989 to pool.
+2026-07-30 11:09:36 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:09:36 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:09:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:09:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:09:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1608633989.
+2026-07-30 11:09:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:36 [main] DEBUG e.h.z.m.S.addStudentByList - ==>  Preparing: INSERT INTO student(name,gender,email,class_id) VALUES (?,?,?,?) , (?,?,?,?)
+2026-07-30 11:09:36 [main] DEBUG e.h.z.m.S.addStudentByList - ==> Parameters: 吴熠东(String), F(String), ccc@qq.com(String), 1(Integer), 张亮(String), M(String), bbb@qq.com(String), 2(Integer)
+2026-07-30 11:09:36 [main] DEBUG e.h.z.m.S.addStudentByList - <==    Updates: 2
+2026-07-30 11:09:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5fe1ce85]
+2026-07-30 11:09:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1608633989 to pool.
+2026-07-30 11:16:39 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:16:39 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:16:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:16:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:16:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:16:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:16:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:16:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 787361897.
+2026-07-30 11:16:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:16:40 [main] DEBUG e.h.z.m.S.selectStudentAll - ==>  Preparing: SELECT s.name name, c.name cname FROM student s JOIN class c ON s.class_id = c.id
+2026-07-30 11:16:40 [main] DEBUG e.h.z.m.S.selectStudentAll - ==> Parameters: 
+2026-07-30 11:16:40 [main] DEBUG e.h.z.m.S.selectStudentAll - <==      Total: 13
+2026-07-30 11:16:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:16:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:16:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 787361897 to pool.
+2026-07-30 11:18:31 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:18:31 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:18:31 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:18:31 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:18:31 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:18:31 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:18:31 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:18:31 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 787361897.
+2026-07-30 11:18:31 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:18:31 [main] DEBUG e.h.z.m.S.selectStudentAll - ==>  Preparing: SELECT s.name name, c.name cname FROM student s JOIN class c ON s.class_id = c.id
+2026-07-30 11:18:31 [main] DEBUG e.h.z.m.S.selectStudentAll - ==> Parameters: 
+2026-07-30 11:18:31 [main] DEBUG e.h.z.m.S.selectStudentAll - <==      Total: 13
+2026-07-30 11:18:31 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:18:31 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:18:31 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 787361897 to pool.
+2026-07-30 11:19:05 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:19:05 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 11:19:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:19:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:19:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:19:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 11:19:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 11:19:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 787361897.
+2026-07-30 11:19:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:19:05 [main] DEBUG e.h.z.m.S.selectStudentAll - ==>  Preparing: SELECT * FROM student s JOIN class c ON s.class_id = c.id
+2026-07-30 11:19:05 [main] DEBUG e.h.z.m.S.selectStudentAll - ==> Parameters: 
+2026-07-30 11:19:05 [main] DEBUG e.h.z.m.S.selectStudentAll - <==      Total: 13
+2026-07-30 11:19:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:19:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2eee3069]
+2026-07-30 11:19:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 787361897 to pool.
+2026-07-30 14:42:54 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:42:54 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:42:54 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:42:54 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:42:54 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:42:54 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:43:12 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:43:12 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:43:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:43:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:43:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:43:12 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:43:12 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 14:43:13 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1528834618.
+2026-07-30 14:43:13 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:43:13 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT name FROM student WHERE name like concat('%',?,'%')
+2026-07-30 14:43:13 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String)
+2026-07-30 14:43:13 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 14:43:13 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:43:13 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:43:13 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1528834618 to pool.
+2026-07-30 14:45:06 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:45:06 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:45:06 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:06 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:06 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:06 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:06 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 14:45:06 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1528834618.
+2026-07-30 14:45:06 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:45:06 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT name FROM student WHERE name like concat('%',?,'%')
+2026-07-30 14:45:06 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String)
+2026-07-30 14:45:06 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 14:45:06 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:45:06 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:45:06 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1528834618 to pool.
+2026-07-30 14:45:35 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:45:35 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 14:45:35 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:35 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:35 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:35 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 14:45:35 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 14:45:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1528834618.
+2026-07-30 14:45:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:45:36 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE name like concat('%',?,'%')
+2026-07-30 14:45:36 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String)
+2026-07-30 14:45:36 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 14:45:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:45:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 14:45:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1528834618 to pool.
+2026-07-30 15:00:52 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:00:52 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:00:52 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:00:52 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:00:52 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:00:52 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:00:52 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:00:52 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1528834618.
+2026-07-30 15:00:52 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 15:00:52 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE name like concat('%',?,'%')
+2026-07-30 15:00:52 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String)
+2026-07-30 15:00:52 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 15:00:52 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 15:00:52 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 15:00:52 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1528834618 to pool.
+2026-07-30 15:01:33 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:01:33 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:01:33 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:01:33 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:01:33 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:01:33 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:01:33 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:01:33 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 1528834618.
+2026-07-30 15:01:33 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 15:01:33 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE name like concat('%',?,'%') AND age>?
+2026-07-30 15:01:33 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String), 6(Integer)
+2026-07-30 15:01:34 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 15:01:34 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 15:01:34 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5b202a3a]
+2026-07-30 15:01:34 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 1528834618 to pool.
+2026-07-30 15:02:30 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:02:30 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:02:30 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:30 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:30 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:30 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:30 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:02:30 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 885910946.
+2026-07-30 15:02:30 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:02:30 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE name like concat('%',?,'%') AND age>?
+2026-07-30 15:02:30 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String), 6(Integer)
+2026-07-30 15:02:30 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 15:02:30 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:02:30 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:02:30 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 885910946 to pool.
+2026-07-30 15:02:37 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:02:37 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:02:37 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:37 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:37 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:37 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:37 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:02:37 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 101874302.
+2026-07-30 15:02:37 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6127a7e]
+2026-07-30 15:02:37 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student
+2026-07-30 15:02:37 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 
+2026-07-30 15:02:37 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 13
+2026-07-30 15:02:37 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6127a7e]
+2026-07-30 15:02:37 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6127a7e]
+2026-07-30 15:02:37 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 101874302 to pool.
+2026-07-30 15:02:40 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:02:40 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:02:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:02:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:02:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 101874302.
+2026-07-30 15:02:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6127a7e]
+2026-07-30 15:02:40 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student
+2026-07-30 15:02:40 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 
+2026-07-30 15:02:40 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 13
+2026-07-30 15:02:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6127a7e]
+2026-07-30 15:02:40 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6127a7e]
+2026-07-30 15:02:40 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 101874302 to pool.
+2026-07-30 15:03:15 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:03:15 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:03:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:03:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:03:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:03:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:03:15 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:03:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 885910946.
+2026-07-30 15:03:15 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:03:15 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE name like concat('%',?,'%')
+2026-07-30 15:03:15 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String)
+2026-07-30 15:03:15 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 15:03:15 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:03:15 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:03:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 885910946 to pool.
+2026-07-30 15:04:04 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:04:04 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:04:04 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:04:04 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:04:04 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:04:04 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:04:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:04:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 885910946.
+2026-07-30 15:04:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:04:05 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE name like concat('%',?,'%') AND age>?
+2026-07-30 15:04:05 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String), 6(Integer)
+2026-07-30 15:04:05 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 15:04:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:04:05 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@34cdeda2]
+2026-07-30 15:04:05 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 885910946 to pool.
+2026-07-30 15:07:37 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:07:37 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:07:38 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:07:38 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:07:38 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:07:38 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:07:38 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:07:38 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 166694583.
+2026-07-30 15:07:38 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@9ef8eb7]
+2026-07-30 15:07:38 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE WHERE name like concat('%',?,'%') AND age>?
+2026-07-30 15:07:38 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String), 6(Integer)
+2026-07-30 15:07:38 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@9ef8eb7]
+2026-07-30 15:07:38 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@9ef8eb7]
+2026-07-30 15:07:38 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 166694583 to pool.
+2026-07-30 15:09:15 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:09:15 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:09:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:09:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:09:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:09:15 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:09:16 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:09:16 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 867288517.
+2026-07-30 15:09:16 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@33b1c5c5]
+2026-07-30 15:09:16 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==>  Preparing: SELECT * FROM student WHERE name like concat('%',?,'%') AND age>?
+2026-07-30 15:09:16 [main] DEBUG e.h.z.m.S.selectStudentByCondition - ==> Parameters: 张(String), 6(Integer)
+2026-07-30 15:09:16 [main] DEBUG e.h.z.m.S.selectStudentByCondition - <==      Total: 2
+2026-07-30 15:09:16 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@33b1c5c5]
+2026-07-30 15:09:16 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@33b1c5c5]
+2026-07-30 15:09:16 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 867288517 to pool.
+2026-07-30 15:31:56 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:31:56 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:31:56 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:31:56 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:31:56 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:31:56 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:31:56 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:31:56 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 18179709.
+2026-07-30 15:31:56 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@115667d]
+2026-07-30 15:31:56 [main] DEBUG e.h.z.m.StudentMapper.getStudentById - ==>  Preparing: SELECT id, name, age, gender, birthday, email, class_id, score FROM student WHERE id = ?
+2026-07-30 15:31:56 [main] DEBUG e.h.z.m.StudentMapper.getStudentById - ==> Parameters: 1(Integer)
+2026-07-30 15:31:56 [main] DEBUG e.h.z.m.StudentMapper.getStudentById - <==      Total: 1
+2026-07-30 15:31:56 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@115667d]
+2026-07-30 15:31:56 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@115667d]
+2026-07-30 15:31:56 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 18179709 to pool.
+2026-07-30 15:38:36 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:38:36 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:38:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:38:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 46941357.
+2026-07-30 15:38:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:36 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - ==>  Preparing: UPDATE student SET name=concat('%',?,'%'), age = ? WHERE id=?
+2026-07-30 15:38:36 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - ==> Parameters: 张亮亮(String), 22(Integer), 17(Integer)
+2026-07-30 15:38:36 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - <==    Updates: 1
+2026-07-30 15:38:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:36 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:36 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 46941357 to pool.
+2026-07-30 15:38:57 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:38:57 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:38:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:38:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:38:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 46941357.
+2026-07-30 15:38:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:57 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - ==>  Preparing: UPDATE student SET name=concat('%',?,'%'), age = ? WHERE id=?
+2026-07-30 15:38:57 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - ==> Parameters: 张亮亮(String), 22(Integer), 17(Integer)
+2026-07-30 15:38:57 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - <==    Updates: 1
+2026-07-30 15:38:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:57 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:38:57 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 46941357 to pool.
+2026-07-30 15:39:39 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:39:39 [main] DEBUG o.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2026-07-30 15:39:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:39:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:39:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:39:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2026-07-30 15:39:39 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Opening JDBC Connection
+2026-07-30 15:39:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Created connection 46941357.
+2026-07-30 15:39:39 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:39:39 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - ==>  Preparing: UPDATE student SET name=?, age = ? WHERE id=?
+2026-07-30 15:39:39 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - ==> Parameters: 张亮亮(String), 22(Integer), 17(Integer)
+2026-07-30 15:39:39 [main] DEBUG e.h.z.m.StudentMapper.updateStudent - <==    Updates: 1
+2026-07-30 15:39:39 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:39:39 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:39:39 [main] DEBUG o.a.i.t.jdbc.JdbcTransaction - Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2cc44ad]
+2026-07-30 15:39:39 [main] DEBUG o.a.i.d.pooled.PooledDataSource - Returned connection 46941357 to pool.

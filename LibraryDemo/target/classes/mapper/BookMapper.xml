@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="edu.hut.zh.mapper.BookMapper">
+
+    <insert id="insert">
+        INSERT INTO books(id, book_name, author, isbn, publisher, publish_year, category_id, total_count,
+                          available_count, price, status, create_time, update_time)
+        VALUES (#{id}, #{bookName}, #{author}, #{isbn}, #{publisher}, #{publishYear}, #{categoryId}, #{totalCount},
+                #{availableCount}, #{price}, #{status}, #{createTime}, #{updateTime})
+    </insert>
+    <update id="updateById">
+        UPDATE books
+        SET book_name=#{bookName},
+            author=#{author},
+            isbn=#{isbn},
+            publisher=#{publisher},
+            publish_year=#{publishYear},
+            category_id=#{categoryId},
+            total_count=#{totalCount},
+            available_count=#{availableCount},
+            price=#{price},
+            status=#{status},
+            create_time=#{createTime},
+            update_time=#{updateTime}
+        WHERE id = #{id}
+    </update>
+    <update id="updateAvailableCount">
+        UPDATE books
+        SET available_count=available_count+#{delta}
+        WHERE id = #{bookId}
+    </update>
+    <delete id="deleteById">
+        DELETE
+        FROM books
+        WHERE id = #{id}
+    </delete>
+    <select id="selectById" resultType="edu.hut.zh.entity.Book">
+        SELECT *
+        FROM books
+        WHERE id = #{id}
+    </select>
+    <select id="selectAll" resultType="edu.hut.zh.entity.Book">
+        SELECT *
+        FROM books
+    </select>
+    <select id="selectByCondition" resultType="edu.hut.zh.entity.Book">
+        SELECT *
+        FROM books
+        <where>
+            <if test="bookName != null and bookName != ''">
+                AND book_name LIKE CONCAT('%', #{bookName}, '%')
+            </if>
+            <if test="author != null and author != ''">
+                AND author LIKE CONCAT('%', #{author}, '%')
+            </if>
+        </where>
+    </select>
+    <select id="selectBookDetail" resultType="edu.hut.zh.dto.BookDetailDTO">
+        SELECT b1.id,
+               b1.book_name,
+               b1.author,
+               b1.isbn,
+               b1.publisher,
+               b1.publish_year,
+               b1.category_id,
+               b1.total_count,
+               b1.available_count,
+               b1.price,
+               b1.status,
+               b1.create_time,
+               b1.update_time,
+               b2.category_name,
+               b2.description
+        FROM books b1
+                 JOIN book_category b2
+                      ON b1.category_id = b2.id
+        WHERE b1.id = #{id}
+    </select>
+</mapper>

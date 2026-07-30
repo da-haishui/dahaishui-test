@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="edu.hut.zh.mapper.BookCategoryMapper">
+    <insert id="insert" parameterType="edu.hut.zh.entity.BookCategory"
+            useGeneratedKeys="true" keyProperty="id">
+        insert into book_category (category_name, description, sort_order, create_time)
+        values (#{categoryName}, #{description}, #{sortOrder}, #{createTime})
+    </insert>
+    <update id="updateById">
+        UPDATE book_category
+        SET category_name=#{categoryName},
+            description=#{description},
+            sort_order=#{sortOrder},
+            create_time=#{createTime}
+        WHERE id = #{id}
+    </update>
+    <delete id="deleteById">
+        DELETE
+        FROM book_category
+        WHERE id = #{id}
+    </delete>
+    <select id="selectById" resultType="edu.hut.zh.entity.BookCategory">
+        SELECT *
+        FROM book_category
+        WHERE id = #{id}
+  
+    </select>
+    <select id="selectAll" resultType="edu.hut.zh.entity.BookCategory">
+        SELECT *
+        FROM book_category
+        ORDER BY sort_order
+    </select>
+</mapper>

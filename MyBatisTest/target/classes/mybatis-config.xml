@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+    <properties resource="datasource.properties"/>
+    <settings>
+        <!-- ✅ 开启驼峰命名自动映射（核心配置） -->
+        <setting name="mapUnderscoreToCamelCase" value="true"/>
+        <setting name="logImpl" value="SLF4J"/>   <!-- 指定日志实现 -->
+
+    </settings>
+    <typeAliases>
+        <typeAlias type="edu.hut.zh.entity.Student" alias="Student"/>
+        <typeAlias type="edu.hut.zh.entity.Classes" alias="Classes"/>
+        <!--        <package name="edu.hut.zh.entity"/>-->
+    </typeAliases>
+    <environments default="development">
+        <environment id="development">
+            <transactionManager type="JDBC"/>
+            <dataSource type="POOLED">
+                <property name="driver" value="${driver}"/>
+                <property name="url"
+                          value="${url}"/>
+                <property name="username" value="${username}"/>
+                <property name="password" value="${password}"/>
+            </dataSource>
+        </environment>
+    </environments>
+
+    <mappers>
+        <mapper resource="edu/hut/zh/mapper/StudentMapper.xml"/>
+        <mapper resource="edu/hut/zh/mapper/ClassMapper.xml"/>
+        <!--        <mapper class="edu.hut.zh.mapper.ClassesMapper"/>-->
+        <!--        <mapper class="edu.hut.zh.mapper.StudentMapper"/>-->
+        <!--        <package name="edu.hut.zh.mapper"/>-->
+    </mappers>
+
+</configuration>
